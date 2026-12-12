@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="4dp">
+
+    <LinearLayout
+        android:id="@+id/bong_chat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="start"
+        android:background="@drawable/bg_tin_nhan"
+        android:orientation="vertical"
+        android:paddingHorizontal="11dp"
+        android:paddingVertical="8dp"
+        tools:ignore="UselessParent">
+
+        <TextView
+            android:id="@+id/noi_dung"
+            style="@style/Text.Ang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            tools:text="Hôm nay bạn đang thèm gì?" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/xem_mon"
+            style="@style/Widget.Ang.Button.Chu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/xem_mon_goi_y"
+            android:visibility="gone" />
+    </LinearLayout>
+</FrameLayout>
