@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hôm Nay Ăn Gì?</string>
+    <string name="back">Quay lại</string>
+    <string name="close">Đóng</string>
+    <string name="chat">Măm Măm AI</string>
+    <string name="open_chat">Mở trợ lý chọn món</string>
+    <string name="send">Gửi</string>
+    <string name="voice">Nhập bằng giọng nói</string>
+    <string name="welcome_start">Bắt đầu ngay</string>
+    <string name="welcome_tagline">Chọn món ngon theo khẩu vị, thời tiết và ngân sách của bạn.</string>
+    <string name="hero_title">Quay món\nthôi nào!</string>
+    <string name="spin_now">Quay món ngay</string>
+    <string name="question">Bạn đang thèm món gì?</string>
+    <string name="filters">Bộ lọc món ăn</string>
+    <string name="chat_subtitle">Gợi ý theo món, ngân sách và thời tiết</string>
+    <string name="chat_subtitle_gemini">Trợ lý Gemini AI · Gợi ý theo khẩu vị và thời tiết</string>
+    <string name="chat_dang_suy_nghi">Măm Măm đang suy nghĩ…</string>
+    <string name="chat_hint">Nhắn cho Măm Măm</string>
+    <string name="chuan_bi_mon_quay">Đang chuẩn bị món…</string>
+    <string name="dang_chon_mon">Món ngon nào sẽ được chọn?</string>
+    <plurals name="quan_gan_trong_5km">
+        <item quantity="other">Tìm thấy %1$d quán trong 5 km, gần nhất trước.</item>
+    </plurals>
+    <string name="khoang_cach_quan">Cách bạn %1$s · đường thẳng</string>
+    <string name="chua_co_quan_5km">Chưa có quán trong bán kính 5 km trên nguồn dữ liệu hiện tại.</string>
+    <string name="nguon_quan_osm">© OpenStreetMap contributors · Nguồn địa điểm</string>
+    <string name="nguon_quan_ai">Gợi ý tham khảo từ Gemini AI</string>
+    <string name="tim_them_google_maps">Tìm nhiều quán hơn trên Google Maps</string>
+    <string name="chi_duong_google_maps">Chỉ đường bằng Google Maps</string>
+    <string name="tim_dat_grabfood">Tìm &amp; đặt món trên GrabFood</string>
+    <string name="chon_mon_gui">Chọn món để gửi</string>
+    <string name="nguoi_nhan_mon_gui">Gửi cho %1$s</string>
+    <string name="tim_mon_gui">Tìm tên món hoặc loại món</string>
+    <string name="mon_vua_quay_gui">Món vừa quay</string>
+    <string name="khong_co_mon_gui">Không có món khớp với từ khóa.</string>
+    <string name="nut_tim_quan">Tìm quán</string>
+    <string name="bo_trong_tim_quan_gan">Để trống để xem các quán gần nhất.</string>
+    <string name="dong_y_tao_tai_khoan">Tôi đồng ý tạo tài khoản và lưu dữ liệu trên thiết bị này</string>
+    <string name="ghi_nho_phien_quan_tri">Ghi nhớ phiên quản trị (30 phút)</string>
+    <string name="ap_dung_ngan_sach">Áp dụng cho chế độ quay theo ngân sách và thực đơn tuần.</string>
+    <string name="dinh_dang_sap_xep">%1$s ▾</string>
+    <string name="dinh_dang_xuat_xu_phut">%1$s · %2$s phút</string>
+    <string name="dinh_dang_ten_va_gia">%1$s · %2$s</string>
+    <string name="gui_loi_moi">Gửi lời mời</string>
+    <string name="dang_gui">Đang gửi…</string>
+    <string name="mo_binh_chon">Mở bình chọn</string>
+    <string name="dang_tao">Đang tạo…</string>
+</resources>

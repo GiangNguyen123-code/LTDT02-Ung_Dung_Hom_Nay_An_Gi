@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="canvas">#FFFAF8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#242023</color>
+    <color name="muted">#69636B</color>
+    <color name="line">#F0E3E1</color>
+    <color name="field_outline">#DACAC7</color>
+    <color name="accent">#C92F37</color>
+    <color name="hero_chip">#992631</color>
+    <color name="coral">#E14A4D</color>
+    <color name="rose">#FFEBE9</color>
+    <color name="rose_border">#F4C8C8</color>
+    <color name="green">#007A4B</color>
+    <color name="green_soft">#E5F5EB</color>
+    <color name="blue">#2E6685</color>
+    <color name="blue_soft">#EAF5FB</color>
+    <color name="gold">#82531D</color>
+    <color name="gold_soft">#FFF2DD</color>
+</resources>

@@ -1,0 +1,5 @@
+# Android Studio tự tạo sdk.dir trong local.properties khi mở project.
+# Sao chép các dòng cần dùng vào local.properties. Không đưa khóa cá nhân lên Git.
+PLACES_API_KEY=
+MAPS_API_KEY=
+GEMINI_API_KEY=

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.Ang.Button" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:fontFamily">@font/work_sans_bold</item>
+        <item name="fontFamily">@font/work_sans_bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:paddingHorizontal">10dp</item>
+        <item name="android:paddingVertical">8dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textColor">@color/surface</item>
+        <item name="backgroundTint">@color/accent</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.Ang.Button.Trang">
+        <item name="android:textColor">@color/accent</item>
+        <item name="backgroundTint">@color/surface</item>
+    </style>
+
+    <style name="Widget.Ang.Button.Vien" parent="Widget.Ang.Button.Trang">
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/rose_border</item>
+    </style>
+
+    <style name="Widget.Ang.Button.Hong" parent="Widget.Ang.Button.Trang">
+        <item name="backgroundTint">@color/rose</item>
+    </style>
+
+    <style name="Widget.Ang.Button.Xanh">
+        <item name="backgroundTint">@color/green</item>
+    </style>
+
+    <style name="Widget.Ang.Button.Chu" parent="Widget.Ang.Button.Trang">
+        <item name="android:minHeight">44dp</item>
+        <item name="android:fontFamily">@font/work_sans_semibold</item>
+        <item name="fontFamily">@font/work_sans_semibold</item>
+        <item name="android:paddingHorizontal">6dp</item>
+        <item name="android:textSize">13sp</item>
+        <item name="backgroundTint">@android:color/transparent</item>
+        <item name="rippleColor">#20C92F37</item>
+    </style>
+
+    <style name="Widget.Ang.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="cardCornerRadius">19dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/line</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.Ang.TheLoaiMon" parent="Widget.Ang.Card">
+        <item name="cardCornerRadius">17dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.Ang.CheDoQuay" parent="Text.Ang">
+        <item name="android:background">@drawable/bg_che_do_quay</item>
+        <item name="android:textColor">@color/chu_che_do_quay</item>
+        <item name="android:fontFamily">@font/work_sans_semibold</item>
+        <item name="fontFamily">@font/work_sans_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingHorizontal">3dp</item>
+        <item name="android:paddingVertical">4dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Text.Ang.Category" parent="Text.Ang">
+        <item name="android:fontFamily">@font/work_sans_bold</item>
+        <item name="fontFamily">@font/work_sans_bold</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">31dp</item>
+    </style>
+
+    <style name="Text.Ang.Pill" parent="Text.Ang">
+        <item name="android:fontFamily">@font/work_sans_semibold</item>
+        <item name="fontFamily">@font/work_sans_semibold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingHorizontal">11dp</item>
+        <item name="android:paddingVertical">6dp</item>
+        <item name="android:background">@drawable/bg_nhan_hong</item>
+        <item name="android:textColor">@color/accent</item>
+    </style>
+
+    <style name="Text.Ang.Price" parent="Text.Ang">
+        <item name="android:fontFamily">@font/work_sans_bold</item>
+        <item name="fontFamily">@font/work_sans_bold</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+
+    <style name="Text.Ang.Rating" parent="Text.Ang.Pill">
+        <item name="android:background">@drawable/bg_nhan_vang</item>
+        <item name="android:textColor">@color/gold</item>
+    </style>
+    <style name="ShapeAppearance.Ang.AnhNho" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Ang.AnhLon" parent="ShapeAppearance.MaterialComponents.MediumComponent">
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="Widget.Ang.GoiYChat" parent="Widget.MaterialComponents.Chip.Action">
+        <item name="android:fontFamily">@font/work_sans_semibold</item>
+        <item name="fontFamily">@font/work_sans_semibold</item>
+        <item name="android:textColor">@color/accent</item>
+        <item name="android:textSize">13sp</item>
+        <item name="chipBackgroundColor">@color/rose</item>
+        <item name="chipMinHeight">35dp</item>
+    </style>
+</resources>

@@ -1,0 +1,74 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'com.google.devtools.ksp'
+}
+
+def localProps = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.isFile()) localFile.withInputStream { localProps.load(it) }
+def placesKey = localProps.getProperty('PLACES_API_KEY', '').trim()
+def mapsKey = localProps.getProperty('MAPS_API_KEY', '').trim()
+def geminiKey = localProps.getProperty('GEMINI_API_KEY', '').trim()
+def hasFirebaseConfig = file('google-services.json').isFile()
+
+android {
+    namespace 'vn.homnayangi.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'vn.homnayangi.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 7
+        versionName '2.2.0'
+        buildConfigField 'String', 'PLACES_API_KEY', groovy.json.JsonOutput.toJson(placesKey)
+        buildConfigField 'boolean', 'HAS_MAPS_KEY', (!mapsKey.isEmpty()).toString()
+        manifestPlaceholders = [mapsKey: mapsKey]
+        buildConfigField 'String', 'GEMINI_API_KEY', groovy.json.JsonOutput.toJson(geminiKey)
+        buildConfigField 'boolean', 'HAS_FIREBASE_CONFIG', hasFirebaseConfig.toString()
+    }
+
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.8.7'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.json:json:20240303'
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.activity:activity-ktx:1.10.1'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.0'
+    implementation 'androidx.fragment:fragment-ktx:1.8.6'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+    implementation 'androidx.viewpager2:viewpager2:1.1.0'
+    implementation 'com.google.android.libraries.places:places:4.1.0'
+    implementation 'com.google.android.gms:play-services-maps:19.0.0'
+    implementation 'androidx.room:room-runtime:2.7.1'
+    implementation 'androidx.room:room-ktx:2.7.1'
+    ksp 'androidx.room:room-compiler:2.7.1'
+    implementation platform('com.google.firebase:firebase-bom:33.7.0')
+    implementation 'com.google.firebase:firebase-firestore-ktx'
+    implementation 'com.google.firebase:firebase-auth-ktx'
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0'
+}
+
+if (hasFirebaseConfig) {
+    apply plugin: 'com.google.gms.google-services'
+}
