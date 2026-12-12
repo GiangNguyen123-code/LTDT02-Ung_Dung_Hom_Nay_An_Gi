@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        style="@style/Widget.Ang.Card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/rose"
+        app:cardCornerRadius="22dp"
+        app:strokeColor="@color/rose_border">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="13dp">
+
+            <TextView
+                android:id="@+id/nhan_mon"
+                style="@style/Text.Ang.Pill"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:text="@string/mon_trung_gacha" />
+
+            <TextView
+                android:id="@+id/ten_mon"
+                style="@style/Text.Ang.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                tools:text="Mì Quảng gà" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/anh_mon"
+                android:layout_width="match_parent"
+                android:layout_height="171dp"
+                android:layout_marginTop="8dp"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop"
+                app:shapeAppearance="@style/ShapeAppearance.Ang.AnhLon"
+                tools:src="@drawable/food_mi_quang_1" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:baselineAligned="false"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:id="@+id/gia_mon"
+                    style="@style/Text.Ang.Price"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    tools:text="38.000đ" />
+
+                <TextView
+                    android:id="@+id/sao_mon"
+                    style="@style/Text.Ang.Rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    tools:text="★ 4,8" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/nhom_va_phut"
+                style="@style/Text.Ang.Small"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                tools:text="Món nước · 25 phút" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/tim_quan_gan_day"
+        style="@style/Widget.Ang.Button.Vien"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/tim_quan_gan_day" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:baselineAligned="false">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/quay_lai"
+            style="@style/Widget.Ang.Button.Vien"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="0dp"
+            android:text="@string/quay_mon_khac"
+            android:layout_weight="1"
+            android:layout_marginStart="0dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/xem_chi_tiet"
+            style="@style/Widget.Ang.Button.Hong"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginTop="0dp"
+            android:text="@string/xem_chi_tiet_mon"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/dat_grab"
+            style="@style/Widget.Ang.Button.Xanh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/dat_grab" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ghi_nhat_ky"
+            style="@style/Widget.Ang.Button.Chu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="@string/ghi_nhat_ky_an" />
+
+    <LinearLayout
+        android:id="@+id/mon_thay_the"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            style="@style/Text.Ang.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mon_tuong_tu" />
+
+        <LinearLayout
+            android:id="@+id/danh_sach_mon_thay_the"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+</LinearLayout>

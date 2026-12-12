@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_panel_anh"
+    android:orientation="vertical"
+    android:paddingVertical="8dp">
+
+    <TextView
+        style="@style/Text.Ang.Section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:text="@string/mui_ten_gacha"
+        android:textColor="@color/accent" />
+
+    <vn.homnayangi.app.ui.DaiQuay
+        android:id="@+id/cua_so_quay"
+        android:layout_width="match_parent"
+        android:layout_height="164dp"
+        android:focusable="false"
+        android:importantForAccessibility="no" />
+
+    <ProgressBar
+        android:id="@+id/dang_chuan_bi"
+        style="?android:attr/progressBarStyleSmall"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center_horizontal" />
+
+    <TextView
+        android:id="@+id/mo_ta_quay"
+        style="@style/Text.Ang.Small"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:accessibilityLiveRegion="polite"
+        android:text="@string/chuan_bi_mon_quay" />
+</LinearLayout>
