@@ -1,0 +1,6 @@
+Dữ liệu © OpenStreetMap contributors, cấp phép theo Open Database License (ODbL).
+Nguồn và giấy phép: https://www.openstreetmap.org/copyright
+Thời điểm dữ liệu OSM: 2026-11-20T07:00:05Z.
+Tâm trích xuất: 16.0678, 108.2208. Bán kính trích xuất: 5 km.
+Truy vấn lấy các quán có tên thuộc restaurant, fast_food và food_court.
+Danh sách lúc chạy lọc theo bán kính 5 km từ vị trí thiết bị.
