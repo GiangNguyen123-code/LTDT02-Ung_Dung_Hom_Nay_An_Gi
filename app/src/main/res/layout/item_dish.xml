@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="19dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/line"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:minHeight="112dp"
+        android:paddingStart="10dp"
+        android:paddingTop="9dp"
+        android:paddingEnd="5dp"
+        android:paddingBottom="9dp">
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/dish_image"
+            android:layout_width="88dp"
+            android:layout_height="96dp"
+            android:layout_marginEnd="11dp"
+            android:importantForAccessibility="no"
+            android:scaleType="centerCrop"
+            tools:src="@drawable/food_pho_1" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/dish_name"
+                style="@style/Text.Ang.Section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                tools:text="Phở bò tái" />
+
+            <TextView
+                android:id="@+id/dish_price"
+                style="@style/Text.Ang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                app:fontFamily="@font/work_sans_bold"
+                android:textColor="@color/accent"
+                tools:text="35.000đ" />
+
+            <TextView
+                android:id="@+id/dish_meta"
+                style="@style/Text.Ang.Small"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/gold"
+                android:textSize="15sp"
+                tools:text="★ 4,9" />
+
+            <TextView
+                android:id="@+id/dish_note"
+                style="@style/Text.Ang.Small"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:textSize="13sp"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/favorite"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_gravity="top"
+            android:background="@android:color/transparent"
+            android:scaleType="center"
+            app:srcCompat="@drawable/ic_heart"
+            app:tint="@color/accent" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="64dp"
+    tools:background="@color/canvas">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="14dp">
+
+        <TextView
+            android:id="@+id/loi_chao"
+            style="@style/Text.Ang.Small"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="@string/chao_khach"
+            app:layout_constraintEnd_toStartOf="@id/ho_so"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tua_trang_chu"
+            style="@style/Text.Ang.Title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="@string/tua_trang_chu"
+            app:layout_constraintEnd_toStartOf="@id/ho_so"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/loi_chao" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/ho_so"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="@drawable/bg_nut_dong"
+            android:backgroundTint="@null"
+            android:contentDescription="@string/ho_so"
+            android:scaleType="center"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_meal"
+            app:tint="@color/accent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <LinearLayout
+        android:id="@+id/banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_home_hero"
+        android:orientation="vertical"
+        android:padding="17dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:gravity="center_vertical">
+
+            <TextView
+                style="@style/Text.Ang.Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/hero_title"
+                android:textColor="@color/surface"
+                android:textSize="26sp" />
+
+            <FrameLayout
+                android:layout_width="102dp"
+                android:layout_height="102dp"
+                android:layout_marginStart="6dp"
+                android:background="@drawable/bg_vong_banner">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/banner_anh"
+                    android:layout_width="92dp"
+                    android:layout_height="92dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.Circle"
+                    app:srcCompat="@drawable/food_pho_1" />
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/banner_anh_ke"
+                    android:layout_width="92dp"
+                    android:layout_height="92dp"
+                    android:layout_gravity="center"
+                    android:alpha="0"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.Circle" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="9dp"
+            android:baselineAligned="false">
+
+            <TextView
+                android:id="@+id/ngau_nhien"
+                style="@style/Widget.Ang.CheDoQuay"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="0dp"
+                android:layout_weight="1"
+                android:text="@string/quay_ngau_nhien" />
+
+            <TextView
+                android:id="@+id/ngan_sach"
+                style="@style/Widget.Ang.CheDoQuay"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:text="@string/quay_ngan_sach" />
+
+            <TextView
+                android:id="@+id/theo_thoi_tiet"
+                style="@style/Widget.Ang.CheDoQuay"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="5dp"
+                android:layout_weight="1"
+                android:text="@string/quay_thoi_tiet" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/quay_mon"
+            style="@style/Widget.Ang.Button.Trang"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:minHeight="51dp"
+            android:text="@string/spin_now"
+            app:icon="@drawable/ic_dice"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconTint="@color/accent" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:baselineAligned="false"
+        android:gravity="center_vertical">
+
+        <TextView
+            style="@style/Text.Ang.Section"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/chon_theo_loai" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/xem_tat_ca"
+            style="@style/Widget.Ang.Button.Chu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/xem_tat_ca" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:baselineAligned="false">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/the_mon_nuoc"
+            style="@style/Widget.Ang.TheLoaiMon"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/anh_mon_nuoc"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.AnhNho"
+                    app:srcCompat="@drawable/food_pho_1" />
+
+                <TextView
+                    style="@style/Text.Ang.Category"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/loai_mon_nuoc" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/the_com_mi"
+            style="@style/Widget.Ang.TheLoaiMon"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="9dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/anh_com_mi"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.AnhNho"
+                    app:srcCompat="@drawable/food_com_tam_1" />
+
+                <TextView
+                    style="@style/Text.Ang.Category"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/loai_com_mi" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9dp"
+        android:baselineAligned="false">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/the_healthy"
+            style="@style/Widget.Ang.TheLoaiMon"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="0dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/anh_healthy"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.AnhNho"
+                    app:srcCompat="@drawable/food_salad_1" />
+
+                <TextView
+                    style="@style/Text.Ang.Category"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/loai_healthy" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/the_an_vat"
+            style="@style/Widget.Ang.TheLoaiMon"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="9dp"
+            android:layout_weight="1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/anh_an_vat"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:importantForAccessibility="no"
+                    android:scaleType="centerCrop"
+                    app:shapeAppearance="@style/ShapeAppearance.Ang.AnhNho"
+                    app:srcCompat="@drawable/food_goi_cuon_1" />
+
+                <TextView
+                    style="@style/Text.Ang.Category"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/loai_an_vat" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+    <include
+        android:id="@+id/thoi_tiet"
+        layout="@layout/section_thoi_tiet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp" />
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Widget.Ang.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/noi_dung"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/tieu_de"
+            style="@style/Text.Ang.Section"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:text="Giới thiệu" />
+
+        <TextView
+            android:id="@+id/mo_ta"
+            style="@style/Text.Ang.Small"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            tools:text="Nội dung thẻ" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
